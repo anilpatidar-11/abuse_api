@@ -1,0 +1,194 @@
+
+
+
+====================
+HINDI / HINGLISH
+====================
+chutiya
+chutiye
+madarchod
+behenchod
+harami
+haramkhor
+kamina
+kamine
+gandu
+bhosdike
+lund
+lodu
+randi
+saala
+kutta
+kutte
+kutiya
+  bc
+  mc
+  mf
+  fc
+====================
+ENGLISH
+====================
+fuck
+fucker
+fucking
+shit
+asshole
+bastard
+bitch
+motherfucker
+dick
+pussy
+cunt
+slut
+whore
+moron
+idiot
+stupid
+
+====================
+PUNJABI
+====================
+bhenchod
+penchod
+madarchod
+kutti
+kutta
+harami
+kanjar
+ullu
+saala
+
+====================
+TAMIL (transliterated)
+====================
+punda
+thevdiya
+ommala
+loosu
+mayiru
+
+====================
+TELUGU (transliterated)
+====================
+lanjakodaka
+puku
+erri puku
+vedhava
+lanja
+
+====================
+KANNADA (transliterated)
+====================
+sule
+bevarsi
+gandu
+huchha
+kelsa illa
+
+====================
+MALAYALAM (transliterated)
+====================
+myre
+punda
+thendi
+thevdiya
+naari
+
+====================
+BENGALI (transliterated)
+====================
+choda
+chodna
+banchod
+shala
+kutta
+
+====================
+MARATHI (transliterated)
+====================
+zhavadya
+lavdya
+chutyala
+harami
+kaminya
+
+====================
+GUJARATI (transliterated)
+====================
+chod
+bhadva
+harami
+kutta
+
+====================
+ODIA / ASSAMESE (transliterated)
+====================
+choda
+harami
+kutta
+
+चूतिया
+चूतिये
+मादरचोद
+बहनचोद
+भोसड़ीके
+गांडू
+लौड़ा
+लौड़े
+लौडिया
+रंडी
+साला
+साली
+हरामी
+हरामखोर
+
+
+
+कमीना
+कमीनों
+कुत्ता
+कुत्ते
+कुतिया
+गधा
+सुअर
+चमचा
+नालायक
+निकम्मा
+बेवकूफ
+बकवास
+फालतू
+
+
+
+रंडीबाज़
+दलाल
+भड़वा
+भड़वे
+आवारा
+लफंगा
+गुंडा
+
+
+
+चूत
+गांड
+लंड
+झाट
+मुठ
+ठरकी
+
+
+चूया
+चुतिya
+चूtiya
+मचोद
+भ*चोद
+गां
+ल**ड़ा
+====================
+NOTE
+====================
+- Spellings vary a lot (e.g., ch*tiya, ch00tiya, chutiyaa).
+- Use normalization + regex + fuzzy matching.
+- For production, combine this with libraries like leo-profanity
+  and add your own language-specific datasets.
